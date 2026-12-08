@@ -4,6 +4,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Stellwerk</title>
         <item>
+            <title>0.9.2</title>
+            <pubDate>Tue, 08 Dec 2026 18:08:14 +0100</pubDate>
+            <sparkle:version>92</sparkle:version>
+            <sparkle:shortVersionString>0.9.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/andreasgoetzke/stellwerk-updates/releases/download/v0.9.2/Stellwerk-0.9.2.dmg" length="3178524" type="application/octet-stream" sparkle:edSignature="B6Sl5lCJXrAeLFHo/JlZMjNRcbzTiyMN+z4MIKDYYsBgFP7H+QhGKm+1lz92q0e3SSqLcPddFqO7hnWWvQinDg=="></enclosure>
+        </item>
+        <item>
             <title>0.9.1</title>
             <pubDate>Tue, 08 Dec 2026 18:00:46 +0100</pubDate>
             <sparkle:version>91</sparkle:version>
@@ -21,6 +29,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Tni4eSyTbCvRitfm0yptbXFyxWtJbfF5WUGSWyVtVujjykHC5fJbpFA+t2EjjLCaoVd4vviK0qfTMY9OirBVCA==
-length: 1688
+edSignature: 5FnOWQml6QHHWFLsAlFOoER0ZiESUxWco2+48ZYEiBRbKpEOjcY+Iq+tdnE4sG9KTaMI1fsXIdjyYs2IzVx5DA==
+length: 2317
 -->
