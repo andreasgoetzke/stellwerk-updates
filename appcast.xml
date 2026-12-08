@@ -4,12 +4,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Stellwerk</title>
         <item>
+            <title>0.9.3</title>
+            <pubDate>Tue, 08 Dec 2026 18:40:56 +0100</pubDate>
+            <sparkle:version>93</sparkle:version>
+            <sparkle:shortVersionString>0.9.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Stellwerk 0.9.3</h2>
+<p><b>Korrigiert</b></p>
+<ul>
+  <li>Freigaben kommen wieder zügig auf iPhone und Uhr an, und „Erlauben“ oder „Ablehnen“ erreicht Claude rechtzeitig. Stellwerk hat während der Arbeit zu oft nach iCloud geschrieben, und iOS hat deshalb auch die Mitteilungen zu Freigaben zurückgehalten. Jetzt gehen nur wichtige Änderungen sofort raus; laufender Text folgt seltener, oder alle paar Sekunden, solange du eine Sitzung auf dem iPhone geöffnet hast.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/andreasgoetzke/stellwerk-updates/releases/download/v0.9.3/Stellwerk-0.9.3.dmg" length="3182104" type="application/octet-stream" sparkle:edSignature="v0W1mpSsyOw5e2PWq8UGWRALvQpD6DHQTN9HA+5N+lnMZwppTH/fyN5HMK78wfplTIGA/91vLuiVp2VykZQwDQ=="></enclosure>
+        </item>
+        <item>
             <title>0.9.2</title>
             <pubDate>Tue, 08 Dec 2026 18:08:14 +0100</pubDate>
             <sparkle:version>92</sparkle:version>
             <sparkle:shortVersionString>0.9.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/andreasgoetzke/stellwerk-updates/releases/download/v0.9.2/Stellwerk-0.9.2.dmg" length="3178524" type="application/octet-stream" sparkle:edSignature="B6Sl5lCJXrAeLFHo/JlZMjNRcbzTiyMN+z4MIKDYYsBgFP7H+QhGKm+1lz92q0e3SSqLcPddFqO7hnWWvQinDg=="></enclosure>
+            <description><![CDATA[<h2>Stellwerk 0.9.2</h2>
+<p><b>Verbessert</b></p>
+<ul>
+  <li>Die Liste in der Menüleiste ist so hoch wie ihre Sitzungen. Scrollen musst du nur noch, wenn nicht alles auf den Bildschirm passt.</li>
+  <li>Der Text unter einer Sitzung ist auf zwei Zeilen gekürzt, damit mehr Sitzungen auf einmal zu sehen sind.</li>
+</ul>
+]]></description>
         </item>
         <item>
             <title>0.9.1</title>
@@ -18,17 +39,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/andreasgoetzke/stellwerk-updates/releases/download/v0.9.1/Stellwerk-0.9.1.dmg" length="3178723" type="application/octet-stream" sparkle:edSignature="lJttASIEk/BFkxABDHVd4kEmQ5pv1+z/Ek3oWeBzp7gx8JHd8nyMADKhT5IOcecMhdWCI8wKVNQyu81jM1hPCA=="></enclosure>
-        </item>
-        <item>
-            <title>0.9.0</title>
-            <pubDate>Tue, 08 Dec 2026 17:51:20 +0100</pubDate>
-            <sparkle:version>90</sparkle:version>
-            <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/andreasgoetzke/stellwerk-updates/releases/download/v0.9.0/Stellwerk-0.9.0.dmg" length="3177093" type="application/octet-stream" sparkle:edSignature="Foj2VxM8qc3tQF9ZMeK1fKg6xcXxvzQjRa82DXNHEDn8vptY7LR7MNazdhEPvJDYbBqB9slHDQRpHy1wPye1Aw=="></enclosure>
+            <description><![CDATA[<h2>Stellwerk 0.9.1</h2>
+<p><b>Korrigiert</b></p>
+<ul>
+  <li>Stellwerk fragt nach dem Start nicht mehr nach deinem Anmeldepasswort. Für „Limits je Modell“ liest es die Anmeldung von Claude Code jetzt nur noch ohne Rückfrage. Fehlt die Erlaubnis, findest du unter Einstellungen › Nutzung den Knopf „Zugriff erlauben…“. Wähle dort „Immer erlauben“, dann fragt macOS nicht wieder.</li>
+</ul>
+]]></description>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 5FnOWQml6QHHWFLsAlFOoER0ZiESUxWco2+48ZYEiBRbKpEOjcY+Iq+tdnE4sG9KTaMI1fsXIdjyYs2IzVx5DA==
-length: 2317
+edSignature: qyNhPmxjp744Ghvd18KTT6yXQJyg9cAaotcOb0IC57Xn1lqEdM95jvnOmC0APJuTOp/al9UiTXq6KCI2LmMzAw==
+length: 3695
 -->
