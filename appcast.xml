@@ -4,6 +4,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Stellwerk</title>
         <item>
+            <title>0.9.6</title>
+            <pubDate>Thu, 10 Dec 2026 11:30:48 +0100</pubDate>
+            <sparkle:version>98</sparkle:version>
+            <sparkle:shortVersionString>0.9.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Stellwerk 0.9.6</h2>
+<p><b>Neu</b></p>
+<ul>
+  <li>OpenCode: Rückfragen (Auswahl, Mehrfachauswahl, Ja/Nein) am Mac, auf iPhone und Watch beantworten, Gesprächsverlauf unterwegs, Versionsprüfung mit Update-Befehl und eine eigene Seite in der Statistik mit exakten Kosten, Kosten je Tag und Tempo.</li>
+  <li>Claudes eigene Push-Meldungen aufs Handy lassen sich aussetzen, solange du am Mac sitzt (Einstellungen → Mitteilungen, Standard aus).</li>
+  <li>Grok Build statt Cursor: Die Cursor-CLI läuft inzwischen als Grok Build. Stellwerk erkennt das, führt Grok als Agenten und bietet an, alte Cursor-Einträge zu entfernen. Wartet Grok auf eine Freigabe, siehst du jetzt den genauen Befehl.</li>
+  <li>Einrichtungshilfe: Hinweis, dass freie Antworten und Stoppen vom iPhone bei Claude, Codex und Grok eine Sitzung in tmux brauchen.</li>
+  <li>„Diagnose sammeln…“ kennt alle Agenten und Verbindungen und läuft im Hintergrund, ohne die Menüleiste aufzuhalten.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/andreasgoetzke/stellwerk-updates/releases/download/v0.9.6/Stellwerk-0.9.6.dmg" length="2928691" type="application/octet-stream" sparkle:edSignature="GO9jbTgJruuV7ls112aW08pmIZm9Q3syQIU690H/RuoC1jWAf1Q1YJj5jBDWm4K9usnZbpAzRWc57ifOrawjBA=="></enclosure>
+        </item>
+        <item>
             <title>0.9.5</title>
             <pubDate>Thu, 10 Dec 2026 08:01:48 +0100</pubDate>
             <sparkle:version>97</sparkle:version>
@@ -46,22 +64,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/andreasgoetzke/stellwerk-updates/releases/download/v0.9.4/Stellwerk-0.9.4.dmg" length="2780769" type="application/octet-stream" sparkle:edSignature="DX2bh5woKAYOoTrIOci1pPLeiEV861C1WXXZpo84TBeH2UTC6fx3Ywk4TwQy6wfgBrIOr4jZtPhNc8m7+7zhCg=="></enclosure>
         </item>
-        <item>
-            <title>0.9.3</title>
-            <pubDate>Tue, 08 Dec 2026 18:40:56 +0100</pubDate>
-            <sparkle:version>93</sparkle:version>
-            <sparkle:shortVersionString>0.9.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Stellwerk 0.9.3</h2>
-<p><b>Korrigiert</b></p>
-<ul>
-  <li>Freigaben kommen wieder zügig auf iPhone und Watch an, und „Erlauben“ oder „Ablehnen“ erreicht Claude rechtzeitig. Stellwerk hat während der Arbeit zu oft nach iCloud geschrieben, und iOS hat deshalb auch die Mitteilungen zu Freigaben zurückgehalten. Jetzt gehen nur wichtige Änderungen sofort raus; laufender Text folgt seltener, oder alle paar Sekunden, solange du eine Sitzung auf dem iPhone geöffnet hast.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/andreasgoetzke/stellwerk-updates/releases/download/v0.9.3/Stellwerk-0.9.3.dmg" length="3182104" type="application/octet-stream" sparkle:edSignature="v0W1mpSsyOw5e2PWq8UGWRALvQpD6DHQTN9HA+5N+lnMZwppTH/fyN5HMK78wfplTIGA/91vLuiVp2VykZQwDQ=="></enclosure>
-        </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: dLco4XnukQ9aAvii44NAR/NOtV3WrT5eu38ynnX+UyDPoGJaEukShTNkW3iiBlTr+DxjrruESdfLltemMKevAA==
-length: 4901
+edSignature: EgxzxbSCTgm9NWAw23I/NVDiV15tM73YnS4aAWg4+6JSRqPO0P7nCHRWJDOInLs7afT0/oSwxjooxEixbEghDg==
+length: 5391
 -->
