@@ -4,6 +4,49 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Stellwerk</title>
         <item>
+            <title>0.9.5</title>
+            <pubDate>Thu, 10 Dec 2026 08:01:48 +0100</pubDate>
+            <sparkle:version>97</sparkle:version>
+            <sparkle:shortVersionString>0.9.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Stellwerk 0.9.5</h2>
+<p><b>Neu</b></p>
+<ul>
+  <li>Cursor und Grok Build: Stellwerk zeigt jetzt auch Sitzungen des Cursor-Agenten und von Grok Build, mit Werkzeugen, Wartezustand und Gesprächsverlauf. Einmal in den Einstellungen verbinden; Freigaben erteilst du weiter im jeweiligen Agenten.</li>
+  <li>Codex: Gesprächsverlauf auf iPhone und Uhr, geschätzte Kosten und Kontext je Sitzung, Limits und Tarif sowie eine eigene Seite in der Statistik.</li>
+  <li>Sitzt du am Mac, erscheinen Fragen und Freigaben sofort im Terminal; Stellwerk zeigt sie dann nur an. Bist du weg, kannst du wie bisher per Mitteilung oder vom iPhone antworten.</li>
+</ul>
+<p><b>Behoben</b></p>
+<ul>
+  <li>Cursor-Sitzungen erschienen als Claude Code.</li>
+  <li>Das Symbol für „iPhone und Watch“ in den Einstellungen fehlte.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/andreasgoetzke/stellwerk-updates/releases/download/v0.9.5/Stellwerk-0.9.5.dmg" length="2862909" type="application/octet-stream" sparkle:edSignature="HQQOg6wALwfSyPR5JteWv3Knykmdgq1csJy38EgfqSdjgUcurf4sPVURLOXHv4ICz0N2RfdrSBmCoCqRzxjrCg=="></enclosure>
+        </item>
+        <item>
+            <title>0.9.4</title>
+            <pubDate>Thu, 10 Dec 2026 02:53:16 +0100</pubDate>
+            <sparkle:version>96</sparkle:version>
+            <sparkle:shortVersionString>0.9.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Stellwerk 0.9.4</h2>
+<p><b>Neu</b></p>
+<ul>
+  <li>Codex: Stellwerk zeigt jetzt auch Sitzungen von OpenAI Codex. Einmal in den Einstellungen verbinden und in Codex mit /hooks bestätigen; danach beantwortest du Freigaben von Codex am Mac oder auf dem iPhone.</li>
+  <li>OpenCode 2: Stellwerk findet den Hintergrunddienst von OpenCode von selbst und zeigt dessen Sitzungen. Freigaben beantwortest du am Mac, in der Mitteilung oder auf dem iPhone; Antworten und Stoppen gehen direkt an OpenCode, auch ohne tmux. Der Verbrauch von heute steht in der Nutzungsanzeige.</li>
+  <li>Nutzung: Wann das 5-Stunden- und das Wochenlimit wieder frei sind, steht jetzt mit Uhrzeit da, auf dem Mac, dem iPhone und bei Siri.</li>
+  <li>Neues App-Symbol im Stil der Morpheus-Apps.</li>
+</ul>
+<p><b>Behoben</b></p>
+<ul>
+  <li>Freigaben, die auf dem iPhone erlaubt wurden, kamen am Mac nicht an. Jetzt gehen sie im selben WLAN direkt und sonst über iCloud; klappt das Senden nicht, sagt das iPhone es.</li>
+  <li>Für die Limits je Modell fragt macOS nicht mehr immer wieder nach dem Zugriff auf den Schlüsselbund.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/andreasgoetzke/stellwerk-updates/releases/download/v0.9.4/Stellwerk-0.9.4.dmg" length="2780769" type="application/octet-stream" sparkle:edSignature="DX2bh5woKAYOoTrIOci1pPLeiEV861C1WXXZpo84TBeH2UTC6fx3Ywk4TwQy6wfgBrIOr4jZtPhNc8m7+7zhCg=="></enclosure>
+        </item>
+        <item>
             <title>0.9.3</title>
             <pubDate>Tue, 08 Dec 2026 18:40:56 +0100</pubDate>
             <sparkle:version>93</sparkle:version>
@@ -12,42 +55,13 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <description><![CDATA[<h2>Stellwerk 0.9.3</h2>
 <p><b>Korrigiert</b></p>
 <ul>
-  <li>Freigaben kommen wieder zügig auf iPhone und Uhr an, und „Erlauben“ oder „Ablehnen“ erreicht Claude rechtzeitig. Stellwerk hat während der Arbeit zu oft nach iCloud geschrieben, und iOS hat deshalb auch die Mitteilungen zu Freigaben zurückgehalten. Jetzt gehen nur wichtige Änderungen sofort raus; laufender Text folgt seltener, oder alle paar Sekunden, solange du eine Sitzung auf dem iPhone geöffnet hast.</li>
+  <li>Freigaben kommen wieder zügig auf iPhone und Watch an, und „Erlauben“ oder „Ablehnen“ erreicht Claude rechtzeitig. Stellwerk hat während der Arbeit zu oft nach iCloud geschrieben, und iOS hat deshalb auch die Mitteilungen zu Freigaben zurückgehalten. Jetzt gehen nur wichtige Änderungen sofort raus; laufender Text folgt seltener, oder alle paar Sekunden, solange du eine Sitzung auf dem iPhone geöffnet hast.</li>
 </ul>
 ]]></description>
             <enclosure url="https://github.com/andreasgoetzke/stellwerk-updates/releases/download/v0.9.3/Stellwerk-0.9.3.dmg" length="3182104" type="application/octet-stream" sparkle:edSignature="v0W1mpSsyOw5e2PWq8UGWRALvQpD6DHQTN9HA+5N+lnMZwppTH/fyN5HMK78wfplTIGA/91vLuiVp2VykZQwDQ=="></enclosure>
         </item>
-        <item>
-            <title>0.9.2</title>
-            <pubDate>Tue, 08 Dec 2026 18:08:14 +0100</pubDate>
-            <sparkle:version>92</sparkle:version>
-            <sparkle:shortVersionString>0.9.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/andreasgoetzke/stellwerk-updates/releases/download/v0.9.2/Stellwerk-0.9.2.dmg" length="3178524" type="application/octet-stream" sparkle:edSignature="B6Sl5lCJXrAeLFHo/JlZMjNRcbzTiyMN+z4MIKDYYsBgFP7H+QhGKm+1lz92q0e3SSqLcPddFqO7hnWWvQinDg=="></enclosure>
-            <description><![CDATA[<h2>Stellwerk 0.9.2</h2>
-<p><b>Verbessert</b></p>
-<ul>
-  <li>Die Liste in der Menüleiste ist so hoch wie ihre Sitzungen. Scrollen musst du nur noch, wenn nicht alles auf den Bildschirm passt.</li>
-  <li>Der Text unter einer Sitzung ist auf zwei Zeilen gekürzt, damit mehr Sitzungen auf einmal zu sehen sind.</li>
-</ul>
-]]></description>
-        </item>
-        <item>
-            <title>0.9.1</title>
-            <pubDate>Tue, 08 Dec 2026 18:00:46 +0100</pubDate>
-            <sparkle:version>91</sparkle:version>
-            <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/andreasgoetzke/stellwerk-updates/releases/download/v0.9.1/Stellwerk-0.9.1.dmg" length="3178723" type="application/octet-stream" sparkle:edSignature="lJttASIEk/BFkxABDHVd4kEmQ5pv1+z/Ek3oWeBzp7gx8JHd8nyMADKhT5IOcecMhdWCI8wKVNQyu81jM1hPCA=="></enclosure>
-            <description><![CDATA[<h2>Stellwerk 0.9.1</h2>
-<p><b>Korrigiert</b></p>
-<ul>
-  <li>Stellwerk fragt nach dem Start nicht mehr nach deinem Anmeldepasswort. Für „Limits je Modell“ liest es die Anmeldung von Claude Code jetzt nur noch ohne Rückfrage. Fehlt die Erlaubnis, findest du unter Einstellungen › Nutzung den Knopf „Zugriff erlauben…“. Wähle dort „Immer erlauben“, dann fragt macOS nicht wieder.</li>
-</ul>
-]]></description>
-        </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: qyNhPmxjp744Ghvd18KTT6yXQJyg9cAaotcOb0IC57Xn1lqEdM95jvnOmC0APJuTOp/al9UiTXq6KCI2LmMzAw==
-length: 3695
+edSignature: dLco4XnukQ9aAvii44NAR/NOtV3WrT5eu38ynnX+UyDPoGJaEukShTNkW3iiBlTr+DxjrruESdfLltemMKevAA==
+length: 4901
 -->
