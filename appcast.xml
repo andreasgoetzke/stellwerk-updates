@@ -4,6 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Stellwerk</title>
         <item>
+            <title>0.9.7</title>
+            <pubDate>Thu, 10 Dec 2026 12:51:27 +0100</pubDate>
+            <sparkle:version>99</sparkle:version>
+            <sparkle:shortVersionString>0.9.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Stellwerk 0.9.7</h2>
+<p><b>Neu</b></p>
+<ul>
+  <li>Drei weitere Agenten: Antigravity (Googles CLI agy) mit Sitzungen, Titel, Modell, Kontext und Wochenkontingent; Amp über ein kleines Plugin; Droid (Factory) mit Sitzungen und Status. Verbinden in den Einstellungen oder der Einrichtungshilfe.</li>
+  <li>Freigaben per Tastendruck: Laufen Grok Build oder Antigravity in tmux und fragen nach einer Freigabe, kannst du am Mac, in der Mitteilung, auf iPhone oder Watch erlauben, ablehnen oder mit einer Nachricht ablehnen. Stellwerk tippt nur, wenn der Dialog mit genau diesem Befehl noch zu sehen ist.</li>
+  <li>Die Einrichtungshilfe zeigt alle gefundenen Agenten vollständig an.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/andreasgoetzke/stellwerk-updates/releases/download/v0.9.7/Stellwerk-0.9.7.dmg" length="2991055" type="application/octet-stream" sparkle:edSignature="CpstlbMeeYGF2CgUWv/YVnYeYNJJx0Web0lD7yuk6U0fIO/CbAxsBwITFP2jE8T415e4UgiBdU0kaAb6Ss7RCA=="></enclosure>
+        </item>
+        <item>
             <title>0.9.6</title>
             <pubDate>Thu, 10 Dec 2026 11:30:48 +0100</pubDate>
             <sparkle:version>98</sparkle:version>
@@ -42,30 +58,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/andreasgoetzke/stellwerk-updates/releases/download/v0.9.5/Stellwerk-0.9.5.dmg" length="2862909" type="application/octet-stream" sparkle:edSignature="HQQOg6wALwfSyPR5JteWv3Knykmdgq1csJy38EgfqSdjgUcurf4sPVURLOXHv4ICz0N2RfdrSBmCoCqRzxjrCg=="></enclosure>
         </item>
-        <item>
-            <title>0.9.4</title>
-            <pubDate>Thu, 10 Dec 2026 02:53:16 +0100</pubDate>
-            <sparkle:version>96</sparkle:version>
-            <sparkle:shortVersionString>0.9.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Stellwerk 0.9.4</h2>
-<p><b>Neu</b></p>
-<ul>
-  <li>Codex: Stellwerk zeigt jetzt auch Sitzungen von OpenAI Codex. Einmal in den Einstellungen verbinden und in Codex mit /hooks bestätigen; danach beantwortest du Freigaben von Codex am Mac oder auf dem iPhone.</li>
-  <li>OpenCode 2: Stellwerk findet den Hintergrunddienst von OpenCode von selbst und zeigt dessen Sitzungen. Freigaben beantwortest du am Mac, in der Mitteilung oder auf dem iPhone; Antworten und Stoppen gehen direkt an OpenCode, auch ohne tmux. Der Verbrauch von heute steht in der Nutzungsanzeige.</li>
-  <li>Nutzung: Wann das 5-Stunden- und das Wochenlimit wieder frei sind, steht jetzt mit Uhrzeit da, auf dem Mac, dem iPhone und bei Siri.</li>
-  <li>Neues App-Symbol im Stil der Morpheus-Apps.</li>
-</ul>
-<p><b>Behoben</b></p>
-<ul>
-  <li>Freigaben, die auf dem iPhone erlaubt wurden, kamen am Mac nicht an. Jetzt gehen sie im selben WLAN direkt und sonst über iCloud; klappt das Senden nicht, sagt das iPhone es.</li>
-  <li>Für die Limits je Modell fragt macOS nicht mehr immer wieder nach dem Zugriff auf den Schlüsselbund.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/andreasgoetzke/stellwerk-updates/releases/download/v0.9.4/Stellwerk-0.9.4.dmg" length="2780769" type="application/octet-stream" sparkle:edSignature="DX2bh5woKAYOoTrIOci1pPLeiEV861C1WXXZpo84TBeH2UTC6fx3Ywk4TwQy6wfgBrIOr4jZtPhNc8m7+7zhCg=="></enclosure>
-        </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: EgxzxbSCTgm9NWAw23I/NVDiV15tM73YnS4aAWg4+6JSRqPO0P7nCHRWJDOInLs7afT0/oSwxjooxEixbEghDg==
-length: 5391
+edSignature: uwHMW774pYgG/QEI+Lj61X8W833eXdWV7Ie0OhWyLMwry+S8MB6GkBLdl9tjv+PCOo9iOROoS90WMcSuabioCA==
+length: 4974
 -->
