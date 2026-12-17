@@ -1,8 +1,26 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Stellwerk</title>
+        <item>
+            <title>0.9.8</title>
+            <pubDate>Thu, 17 Dec 2026 02:52:22 +0100</pubDate>
+            <sparkle:version>102</sparkle:version>
+            <sparkle:shortVersionString>0.9.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Stellwerk 0.9.8</h2>
+<p><b>Neu</b></p>
+<ul>
+  <li>Das Fenster in der Menüleiste zeigt nur noch Agenten, die mit Stellwerk verbunden sind. Trennst du einen Agenten, verschwinden dort auch seine gespeicherten Limits, Meldungen und Hinweise. Das Fenster „Sitzungen“ zeigt weiterhin alle.</li>
+  <li>Version und Build stehen dort jetzt klein unter dem Titel.</li>
+  <li>Neues App-Symbol: ein Terminalfenster mit Eingabeaufforderung.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/andreasgoetzke/stellwerk-updates/releases/download/v0.9.8/Stellwerk-0.9.8.dmg" length="3016278" type="application/octet-stream" sparkle:edSignature="ftEBkp275B52GTlf+OukbFq4gzsuoTn74XaGtVjgYmp/kYct09xZrlLDEvql7d7RPxKtP20elgYNj6qeBNfnAw=="/>
+        </item>
         <item>
             <title>0.9.7</title>
             <pubDate>Thu, 10 Dec 2026 12:51:27 +0100</pubDate>
@@ -17,49 +35,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <li>Die Einrichtungshilfe zeigt alle gefundenen Agenten vollständig an.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/andreasgoetzke/stellwerk-updates/releases/download/v0.9.7/Stellwerk-0.9.7.dmg" length="2991055" type="application/octet-stream" sparkle:edSignature="CpstlbMeeYGF2CgUWv/YVnYeYNJJx0Web0lD7yuk6U0fIO/CbAxsBwITFP2jE8T415e4UgiBdU0kaAb6Ss7RCA=="></enclosure>
-        </item>
-        <item>
-            <title>0.9.6</title>
-            <pubDate>Thu, 10 Dec 2026 11:30:48 +0100</pubDate>
-            <sparkle:version>98</sparkle:version>
-            <sparkle:shortVersionString>0.9.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Stellwerk 0.9.6</h2>
-<p><b>Neu</b></p>
-<ul>
-  <li>OpenCode: Rückfragen (Auswahl, Mehrfachauswahl, Ja/Nein) am Mac, auf iPhone und Watch beantworten, Gesprächsverlauf unterwegs, Versionsprüfung mit Update-Befehl und eine eigene Seite in der Statistik mit exakten Kosten, Kosten je Tag und Tempo.</li>
-  <li>Claudes eigene Push-Meldungen aufs Handy lassen sich aussetzen, solange du am Mac sitzt (Einstellungen → Mitteilungen, Standard aus).</li>
-  <li>Grok Build statt Cursor: Die Cursor-CLI läuft inzwischen als Grok Build. Stellwerk erkennt das, führt Grok als Agenten und bietet an, alte Cursor-Einträge zu entfernen. Wartet Grok auf eine Freigabe, siehst du jetzt den genauen Befehl.</li>
-  <li>Einrichtungshilfe: Hinweis, dass freie Antworten und Stoppen vom iPhone bei Claude, Codex und Grok eine Sitzung in tmux brauchen.</li>
-  <li>„Diagnose sammeln…“ kennt alle Agenten und Verbindungen und läuft im Hintergrund, ohne die Menüleiste aufzuhalten.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/andreasgoetzke/stellwerk-updates/releases/download/v0.9.6/Stellwerk-0.9.6.dmg" length="2928691" type="application/octet-stream" sparkle:edSignature="GO9jbTgJruuV7ls112aW08pmIZm9Q3syQIU690H/RuoC1jWAf1Q1YJj5jBDWm4K9usnZbpAzRWc57ifOrawjBA=="></enclosure>
-        </item>
-        <item>
-            <title>0.9.5</title>
-            <pubDate>Thu, 10 Dec 2026 08:01:48 +0100</pubDate>
-            <sparkle:version>97</sparkle:version>
-            <sparkle:shortVersionString>0.9.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Stellwerk 0.9.5</h2>
-<p><b>Neu</b></p>
-<ul>
-  <li>Cursor und Grok Build: Stellwerk zeigt jetzt auch Sitzungen des Cursor-Agenten und von Grok Build, mit Werkzeugen, Wartezustand und Gesprächsverlauf. Einmal in den Einstellungen verbinden; Freigaben erteilst du weiter im jeweiligen Agenten.</li>
-  <li>Codex: Gesprächsverlauf auf iPhone und Uhr, geschätzte Kosten und Kontext je Sitzung, Limits und Tarif sowie eine eigene Seite in der Statistik.</li>
-  <li>Sitzt du am Mac, erscheinen Fragen und Freigaben sofort im Terminal; Stellwerk zeigt sie dann nur an. Bist du weg, kannst du wie bisher per Mitteilung oder vom iPhone antworten.</li>
-</ul>
-<p><b>Behoben</b></p>
-<ul>
-  <li>Cursor-Sitzungen erschienen als Claude Code.</li>
-  <li>Das Symbol für „iPhone und Watch“ in den Einstellungen fehlte.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/andreasgoetzke/stellwerk-updates/releases/download/v0.9.5/Stellwerk-0.9.5.dmg" length="2862909" type="application/octet-stream" sparkle:edSignature="HQQOg6wALwfSyPR5JteWv3Knykmdgq1csJy38EgfqSdjgUcurf4sPVURLOXHv4ICz0N2RfdrSBmCoCqRzxjrCg=="></enclosure>
+            <enclosure url="https://github.com/andreasgoetzke/stellwerk-updates/releases/download/v0.9.7/Stellwerk-0.9.7.dmg" length="2991055" type="application/octet-stream" sparkle:edSignature="CpstlbMeeYGF2CgUWv/YVnYeYNJJx0Web0lD7yuk6U0fIO/CbAxsBwITFP2jE8T415e4UgiBdU0kaAb6Ss7RCA=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: uwHMW774pYgG/QEI+Lj61X8W833eXdWV7Ie0OhWyLMwry+S8MB6GkBLdl9tjv+PCOo9iOROoS90WMcSuabioCA==
-length: 4974
+</rss>
+<!-- sparkle-signatures:
+edSignature: RH6jN+s+kEmgFicW6lwrz7yLCbEYCA7EUZrM99pXG+wsAhOuUAQZxnd/g4J2vpax75apWTM+j63MvCp0YO0uAg==
+length: 2917
 -->
